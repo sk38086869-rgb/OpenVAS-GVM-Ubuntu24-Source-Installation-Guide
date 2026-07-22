@@ -11,8 +11,6 @@ OpenVAS-GVM-Ubuntu24-Source-Installation-Guide/
 │
 ├── README.md
 ├── QUICK_START.md
-├── MASTER_COMMANDS.md
-├── TROUBLESHOOTING.md
 │
 ├── docs/
 │   ├── Complete_GVM_OpenVAS_Installation_and_Troubleshooting_Guide_Ubuntu24.04_v2.0.pdf
@@ -24,8 +22,11 @@ OpenVAS-GVM-Ubuntu24-Source-Installation-Guide/
 │   ├── check_gvm_status.sh
 │   └── restart_gvm_services.sh
 │
+├── screenshots/
 │
 ├── commands/
+│   └── MASTER_COMMANDS.md
 │
 └── troubleshooting/
+    └── TROUBLESHOOTING.md
 ```
